@@ -1,4 +1,3 @@
-/.vscode/
 /vendor/
 /node_modules/
 /tests/resources/storage/
@@ -18,3 +17,4 @@ dev/yasd_init.php
 Makefile
 appwrite.json
 /.zed/
+config.bat
